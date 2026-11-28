@@ -6,6 +6,8 @@ It is aimed at store owners and SEO teams who restructure catalogs, retire produ
 
 Product page: [kishansavaliya.com/magento-2-redirects.html](https://kishansavaliya.com/magento-2-redirects.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ![Redirects grid](docs/images/02-redirects-grid.png)
 
 ## Features
@@ -265,7 +267,7 @@ The tables `panth_seo_redirect`, `panth_seo_404_log` and `panth_seo_404_cluster`
 ## Support
 
 - Product page: [kishansavaliya.com/magento-2-redirects.html](https://kishansavaliya.com/magento-2-redirects.html)
-- Contact form: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
 - Email: kishansavaliyakb@gmail.com
 - Bug reports: [GitHub issues](https://github.com/mage2sk/module-redirects/issues)
 
