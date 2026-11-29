@@ -271,6 +271,10 @@ The tables `panth_seo_redirect`, `panth_seo_404_log` and `panth_seo_404_cluster`
 - Email: kishansavaliyakb@gmail.com
 - Bug reports: [GitHub issues](https://github.com/mage2sk/module-redirects/issues)
 
+## Community
+
+Join [CTRL + ALT + AI](https://discord.gg/jkpZJfQGYP), a free Discord community to share prompts, compare AI tools, and learn from real experiments with agents and automation.
+
 ## License
 
 Free and open source under the MIT License. See [LICENSE.txt](LICENSE.txt).
