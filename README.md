@@ -267,7 +267,7 @@ The tables `panth_seo_redirect`, `panth_seo_404_log` and `panth_seo_404_cluster`
 ## Support
 
 - Product page: [kishansavaliya.com/magento-2-redirects.html](https://kishansavaliya.com/magento-2-redirects.html)
-- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Discord: [discord.gg/jkpZJfQGYP](https://discord.gg/jkpZJfQGYP)
 - Email: kishansavaliyakb@gmail.com
 - Bug reports: [GitHub issues](https://github.com/mage2sk/module-redirects/issues)
 
